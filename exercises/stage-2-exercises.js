@@ -14,6 +14,7 @@ import { menuItems } from "../fakeData/foodTruckDB.js";
 
 function countMenuItems(items) {
   // TODO: your code here
+  return items.length;
 }
 
 console.log(countMenuItems(menuItems));
@@ -27,6 +28,7 @@ console.log(countMenuItems(menuItems));
 
 function getFirstMenuItem(items) {
   // TODO: your code here
+  return items[0];
 }
 
 console.log(getFirstMenuItem(menuItems));
@@ -40,6 +42,8 @@ console.log(getFirstMenuItem(menuItems));
 
 function getFirstItemName(items) {
   // TODO: your code here
+  return items[0]?.name;
+  //ใช้ ? เพื่อเช็คว่าถ้าไม่มีข้อมูลใน Array ตัวแรกก็ให้คืนค่าเป็น undefined แทนครับ
 }
 
 console.log(getFirstItemName(menuItems));
@@ -54,6 +58,8 @@ console.log(getFirstItemName(menuItems));
 
 function getLastMenuItem(items) {
   // TODO: your code here
+  return items[items.length - 1];
+  // Array จะเริ่มจาก 0 เสมอ ดังนั้นตำแหน่งสุดท้ายจะเท่ากับสูตร length(จำนวนทั้งหมดของitem ภายใน Array) - 1 จะได้เป็นตำแหน่งสุดท้ายครับ
 }
 
 console.log(getLastMenuItem(menuItems));
@@ -67,6 +73,7 @@ console.log(getLastMenuItem(menuItems));
 
 function getLastItemPrice(items) {
   // TODO: your code here
+  return items[items.length - 1].price;
 }
 
 console.log(getLastItemPrice(menuItems));
